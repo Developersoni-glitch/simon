@@ -1,0 +1,1154 @@
+/* ============================================================
+   Simon Physiotherapy and Rehab inc. — Custom Styles
+   DO NOT modify original template CSS files.
+   All customizations go here.
+   ============================================================ */
+
+
+/* -------------------------------------------------------
+   1. SERVICES MEGA DROPDOWN — Two-Column Layout
+   ------------------------------------------------------- */
+
+@media (min-width: 992px) {
+    .navbar-nav .nav-item:hover>.dropdown-menu.services-mega-menu,
+    .navbar-nav .nav-item:focus-within>.dropdown-menu.services-mega-menu {
+        display: flex !important;
+        flex-wrap: wrap;
+        min-width: 480px;
+        padding: 10px 5px;
+    }
+    .navbar-nav .dropdown-menu.services-mega-menu .nav-item {
+        width: 50%;
+        box-sizing: border-box;
+    }
+    .navbar-nav .dropdown-menu.services-mega-menu .nav-link {
+        white-space: normal;
+        padding: 6px 16px;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar-nav .nav-item {
+        position: relative;
+    }
+    .services-mega-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 99999;
+        margin-top: 0 !important;
+    }
+    .navbar-nav .nav-item:hover .services-mega-menu {
+        display: flex !important;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* -------------------------------------------------------
+   2. ACTIVE NAV LINK HIGHLIGHT
+   ------------------------------------------------------- */
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-item>.nav-link.active {
+    color: var(--mainColor, #0d6efd) !important;
+    font-weight: 600;
+}
+
+
+/* -------------------------------------------------------
+   3. BLOG DROPDOWN — Prevent nested overflow
+   ------------------------------------------------------- */
+
+@media (min-width: 992px) {
+    .navbar-nav .dropdown-menu {
+        min-width: 220px;
+    }
+}
+
+
+/* -------------------------------------------------------
+   4. MOBILE NAV — Service list refinements
+   ------------------------------------------------------- */
+
+#navbarAccordionServices .accordion-link {
+    font-size: 14px;
+    padding-left: 20px;
+}
+
+
+/* -------------------------------------------------------
+   5. SERVICE SIDEBAR — Highlight current service
+   ------------------------------------------------------- */
+
+.category-list-one li a:hover,
+.category-list-one li a.active-service {
+    font-weight: 600;
+}
+
+
+/* -------------------------------------------------------
+   6. FOOTER — Clinic name styling
+   ------------------------------------------------------- */
+
+.copyright-text span {
+    font-weight: 700;
+}
+
+
+/* -------------------------------------------------------
+   7. SERVICE DETAILS — Feature item spacing
+   ------------------------------------------------------- */
+
+.features-item-wrap .feature-item {
+    margin-bottom: 20px;
+}
+
+
+/* -------------------------------------------------------
+   8. BREADCRUMB — Capitalization fix
+   ------------------------------------------------------- */
+
+.breadcrumb-content h1 {
+    text-transform: none;
+}
+
+
+/* ========================================== 
+
+
+/* ==========================================
+   HOME PAGE - Simon Brand Colors
+========================================== */
+
+
+/* Small blue headings ko green karo */
+
+.hero-content span,
+.content-title-one span,
+.section-title span {
+    color: #00B140 !important;
+}
+
+
+/* Home page ke saare buttons orange */
+
+.btn-one,
+.btn-two {
+    background-color: #F57C00 !important;
+    border-color: #F57C00 !important;
+    color: #ffffff !important;
+}
+
+
+/* Button hover */
+
+.btn-one:hover,
+.btn-two:hover {
+    background-color: #d96a00 !important;
+    border-color: #d96a00 !important;
+    color: #ffffff !important;
+}
+
+
+/* Small section headings ko green karo */
+
+.content-title-one span,
+.content-title-two span,
+.section-title span,
+.section-title-one span,
+.section-title-two span {
+    color: #00B140 !important;
+}
+
+
+/* Left side wali line bhi green */
+
+.content-title-one span::before,
+.content-title-two span::before,
+.section-title span::before,
+.section-title-one span::before,
+.section-title-two span::before {
+    background-color: #00B140 !important;
+}
+
+.switch-theme-mode {
+    display: none !important;
+}
+
+
+/* =====================================================
+   ICON COLOR OVERRIDES
+   Production Approved Custom Styles
+   ===================================================== */
+
+
+/* ===========================
+   Feature Cards Icons
+   =========================== */
+
+.feature-card .feature-icon i {
+    color: #F57C00 !important;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-icon i {
+    color: #0d6efd !important;
+}
+
+
+/* ===========================
+   Why Choose Us Icons
+   =========================== */
+
+.wh-card-one .wh-icon i {
+    color: #F57C00 !important;
+    transition: all 0.3s ease;
+}
+
+.wh-card-one:hover .wh-icon i {
+    color: #0d6efd !important;
+}
+
+
+/* ===========================
+   Blog Meta Icons
+   =========================== */
+
+.blog-metainfo li i {
+    color: #F57C00 !important;
+    transition: all 0.3s ease;
+}
+
+.blog-card-one:hover .blog-metainfo li i {
+    color: #0d6efd !important;
+}
+
+
+/* ===========================
+   Blog Date
+   =========================== */
+
+.blog-date {
+    color: #F57C00 !important;
+    transition: all 0.3s ease;
+}
+
+.blog-date span {
+    color: #F57C00 !important;
+}
+
+.blog-card-one:hover .blog-date,
+.blog-card-one:hover .blog-date span {
+    color: #0d6efd !important;
+}
+
+
+/* Equal Height Service Cards */
+
+
+/* .service-card-one {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card-one .service-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card-one .service-info p {
+    flex-grow: 1;
+} */
+
+
+/* Service Card Alignment Fix */
+
+.service-card-one .service-img img {
+    width: 100%;
+    display: block;
+}
+
+.service-card-one .service-img {
+    width: 100%;
+}
+
+
+/* .service-card-one .service-info {
+    padding: 30px;
+} */
+
+.service-card-one {
+    overflow: hidden;
+}
+
+
+/* Direct Billing */
+
+
+/* .direct-billing-wrap .swiper-slide {
+    text-align: center;
+}
+
+.direct-billing-wrap .swiper-slide img {
+    max-width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+
+.direct-billing-wrap .swiper-slide img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+} */
+
+
+/* Direct Billing Logo Fix */
+
+.direct-billing-wrap .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+}
+
+.direct-billing-wrap .swiper-slide img {
+    max-width: 160px;
+    max-height: 80px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.direct-billing-wrap .swiper-slide img:hover {
+    transform: scale(1.05);
+}
+
+.testimonial-wrap .section-title-one {
+    position: relative;
+    z-index: 999;
+}
+
+.testimonial-slider-one {
+    margin-top: 0;
+}
+
+
+/* Hero Slider Arrows */
+
+.hero-button-prev,
+.hero-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 99;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #0C0078;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.hero-button-prev {
+    left: 20px;
+}
+
+.hero-button-next {
+    right: 20px;
+}
+
+.hero-button-prev:hover,
+.hero-button-next:hover {
+    background: #F57C00;
+    color: #ffffff;
+}
+
+.hero-button-prev i,
+.hero-button-next i {
+    font-size: 28px;
+}
+
+.hero-wrap.hero-one .container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+/* Hero Content Padding Fix */
+
+.hero-wrap.hero-one .hero-content {
+    padding-left: 60px !important;
+}
+
+
+/* Service title above image */
+
+
+/* .service-top-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #14127D;
+    padding: 20px 15px 15px;
+    line-height: 1.3;
+}
+
+/* Keep original image size */
+
+
+/* .service-card-one .service-img img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Description spacing */
+
+
+/* .service-card-one .service-info {
+    padding: 20px 25px 25px;
+}
+
+.service-card-one .service-info p {
+    margin-bottom: 0;
+}   */
+
+
+/* Service title above image */
+
+.service-card-one .service-top-title {
+    text-align: center !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: #14127D !important;
+    /* padding: 10px 15px 25px !important; */
+    padding-bottom: 20px;
+    line-height: 1.3 !important;
+    display: block !important;
+}
+
+.service-card-one .service-img img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.service-card-one .service-info {
+    padding: 20px 25px 25px;
+}
+
+.service-card-one .service-info p {
+    margin-bottom: 0;
+}
+
+
+/* ==========================
+   Homepage Section Spacing System
+   Desktop: 100px | Tablet: 70px | Mobile: 60px
+========================== */
+
+.ptb-100 {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .ptb-100 {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .ptb-100 {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+}
+
+
+/* ==========================
+   Mobile Hero Final Fix
+========================== */
+
+@media only screen and (max-width: 767px) {
+    .hero-wrap.hero-one .hero-slide-item {
+        padding: 0 !important;
+        min-height: clamp(520px, 85vh, 680px);
+        background-size: cover !important;
+        background-position: center 30% !important;
+        background-repeat: no-repeat !important;
+    }
+    .hero-wrap.hero-one .hero-slide-item .hero-content h1 {
+        font-size: 26px !important;
+        line-height: 32px !important;
+        margin-bottom: 15px !important;
+    }
+    .hero-wrap.hero-one .hero-slide-item .hero-content {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: 100% !important;
+        padding: 25px 20px !important;
+        box-sizing: border-box;
+    }
+    .hero-wrap.hero-one .hero-content span {
+        font-size: 14px !important;
+    }
+    .hero-button-prev,
+    .hero-button-next {
+        display: none !important;
+    }
+    .client-likes h6 {
+        font-size: 14px !important;
+    }
+}
+
+
+/* Mobile Service Card Center Fix */
+
+@media only screen and (max-width: 767px) {
+    .service-wrap .row>div {
+        display: flex;
+        justify-content: center;
+    }
+    .service-wrap .col-11 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .service-card-one {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .section-title-one {
+        margin-left: 0 !important;
+        text-align: center !important;
+    }
+    .testimonial-wrap .section-title-one {
+        text-align: left !important;
+    }
+}
+
+
+/* booking balde page */
+
+.book-section {
+    position: relative;
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.book-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    filter: blur(2px);
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+.book-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.75);
+    z-index: 2;
+}
+
+.book-section .container {
+    position: relative;
+    z-index: 3;
+}
+
+
+/* .book-section {
+                    background: url('{{ asset('frontend/images/bookbg.png') }}');
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    padding: 80px 0;
+                    margin-top: 80px;
+                } */
+
+.booking-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.booking-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.booking-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.btn-book {
+    background: #0d6efd;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-book:hover {
+    background: #0b5ed7;
+    color: #fff;
+}
+
+
+/* Testimonial Section Title */
+
+.testimonial-title {
+    margin-bottom: 50px;
+    padding-left: 60px;
+}
+
+@media (max-width: 767px) {
+    .testimonial-title {
+        padding-right: 55px;
+        text-align: center;
+    }
+}
+
+.service-card-one {
+    border: 1px solid #d5c8c8e1;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.service-card-one:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.09);
+}
+
+
+/* service_detail blade*/
+
+
+/* .service-details-section {
+    padding-top: 130px;
+    padding-bottom: 80px;
+} */
+
+.service-main-card {
+    background: #fff;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.service-image {
+    position: relative;
+}
+
+.service-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.service-image::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.35));
+}
+
+.service-content {
+    padding: 45px;
+}
+
+.service-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.service-description {
+    font-size: 17px;
+    line-height: 32px;
+    color: #555;
+}
+
+.service-description p {
+    margin-bottom: 20px;
+}
+
+.service-description img {
+    max-width: 100%;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+.service-description h2,
+.service-description h3,
+.service-description h4 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #111;
+}
+
+.service-description ul {
+    padding-left: 20px;
+}
+
+.service-description li {
+    margin-bottom: 10px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient( 135deg, #ff7b00, #ff9a3c);
+    color: #fff;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 35px;
+    transition: .3s;
+}
+
+.back-btn:hover {
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+
+/* Sidebar */
+
+.sidebar-box {
+    background: #fff;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 120px;
+}
+
+.sidebar-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.sidebar-title:after {
+    content: '';
+    width: 70px;
+    height: 4px;
+    background: #ff7b00;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-radius: 10px;
+}
+
+.recent-service {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.recent-service:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.recent-service img {
+    width: 90px;
+    height: 90px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.recent-service h5 {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0;
+}
+
+.recent-service a {
+    color: #111;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.recent-service a:hover {
+    color: #ff7b00;
+}
+
+@media(max-width:991px) {
+    .sidebar-box {
+        position: relative;
+        top: auto;
+    }
+    .service-image img {
+        height: 350px;
+    }
+}
+
+@media(max-width:768px) {
+    .service-content {
+        padding: 25px;
+    }
+    .service-title {
+        font-size: 30px;
+    }
+    .service-image img {
+        height: 250px;
+    }
+}
+
+
+/* footer css */
+
+#bookAppointmentBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    font-size: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(13, 110, 253, .7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(13, 110, 253, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(13, 110, 253, 0);
+    }
+}
+
+#bookAppointmentBtn i {
+    font-size: 22px;
+}
+
+#bookAppointmentBtn:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* contact page css */
+
+.contact-hero {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    background-image: url('{{ asset("frontend/simon/assets/img/hero/hero-slide-2.webp") }}');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 28, 82, 0.75);
+}
+
+.contact-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content .sub-title {
+    display: inline-block;
+    color: #ff8a00;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    color: #fff;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #fff;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.breadcrumb-list {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.breadcrumb-list li {
+    color: #fff;
+}
+
+.breadcrumb-list li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.breadcrumb-list li:last-child {
+    color: #ff8a00;
+}
+
+@media(max-width:991px) {
+    .contact-hero {
+        min-height: 420px;
+    }
+    .hero-content h1 {
+        font-size: 42px;
+    }
+}
+
+@media(max-width:576px) {
+    .contact-hero {
+        min-height: 350px;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .hero-content p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+}
+
+
+/* contact info card */
+
+.contact-info-section {
+    margin-top: -60px;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 80px;
+}
+
+.contact-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 25px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #eef4ff;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box i {
+    color: #0b2d78;
+    font-size: 26px;
+}
+
+.contact-card h4 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #0b2d78;
+}
+
+.contact-card p {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-card span {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* table part */
+
+.contact-form-box,
+.contact-info-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .08);
+    height: 100%;
+}
+
+.section-tag {
+    display: inline-block;
+    color: #ff8a00;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.contact-form-box h2,
+.contact-info-box h2 {
+    color: #0b2d78;
+    margin-bottom: 20px;
+}
+
+.contact-form-box .form-control {
+    height: 55px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.contact-form-box textarea.form-control {
+    height: auto;
+}
+
+.contact-info-box p {
+    color: #666;
+    line-height: 30px;
+}
+
+.contact-features {
+    padding: 0;
+    margin: 25px 0 0;
+    list-style: none;
+}
+
+.contact-features li {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #222;
+}
+
+@media(max-width:991px) {
+    .contact-form-box,
+    .contact-info-box {
+        padding: 30px;
+    }
+}
+
+
+/* google map */
+
+.map-section {
+    padding: 100px 0;
+    background: #f8f9fa;
+}
+
+.map-wrapper {
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .08);
+}
+
+.map-wrapper iframe {
+    display: block;
+}
+
+
+/* cta section */
+
+.contact-cta {
+    padding: 100px 0;
+}
+
+.cta-box {
+    background: #0b2d78;
+    padding: 80px 50px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.cta-box h2 {
+    color: #fff;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.cta-box p {
+    color: #fff;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 30px;
+}
+
+@media(max-width:768px) {
+    .cta-box {
+        padding: 50px 25px;
+    }
+    .cta-box h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* end contact css */

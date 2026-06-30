@@ -1,0 +1,58 @@
+[08-May-2026 11:56:21 UTC] PHP Warning:  include(/home/sdinc/public_html/demo/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/sdinc/public_html/demo/vendor/composer/ClassLoader.php on line 576
+[08-May-2026 11:56:21 UTC] PHP Warning:  include(): Failed opening '/home/sdinc/public_html/demo/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/sdinc/public_html/demo/vendor/composer/ClassLoader.php on line 576
+[08-May-2026 11:56:21 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php:889
+Stack trace:
+#0 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(889): ReflectionClass->__construct('App\\Http\\Kernel')
+#1 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#2 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#3 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#4 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#7 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#8 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(841): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#9 /home/sdinc/public_html/demo/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php:891
+Stack trace:
+#0 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#1 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#2 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#3 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#4 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#5 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#6 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#7 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(841): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/sdinc/public_html/demo/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 {main}
+  thrown in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 891
+[08-May-2026 11:56:23 UTC] PHP Warning:  include(/home/sdinc/public_html/demo/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/sdinc/public_html/demo/vendor/composer/ClassLoader.php on line 576
+[08-May-2026 11:56:23 UTC] PHP Warning:  include(): Failed opening '/home/sdinc/public_html/demo/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/sdinc/public_html/demo/vendor/composer/ClassLoader.php on line 576
+[08-May-2026 11:56:23 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php:889
+Stack trace:
+#0 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(889): ReflectionClass->__construct('App\\Http\\Kernel')
+#1 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#2 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#3 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#4 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#7 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#8 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(841): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#9 /home/sdinc/public_html/demo/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php:891
+Stack trace:
+#0 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build('App\\Http\\Kernel')
+#1 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('App\\Http\\Kernel', Array, false)
+#2 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(295): Illuminate\Foundation\Application->resolve('App\\Http\\Kernel', Array, false)
+#3 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(885): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#4 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(770): Illuminate\Container\Container->build(Object(Closure))
+#5 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(856): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array, true)
+#6 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php(706): Illuminate\Foundation\Application->resolve('Illuminate\\Cont...', Array)
+#7 /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(841): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/sdinc/public_html/demo/public/index.php(49): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 {main}
+  thrown in /home/sdinc/public_html/demo/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 891

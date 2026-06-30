@@ -1,0 +1,4 @@
+storage/app/google/
+storage/app/analytics/
+storage/app/public/*.sql
+*.zip
